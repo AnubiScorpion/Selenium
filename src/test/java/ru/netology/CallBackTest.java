@@ -20,7 +20,7 @@ class CallBackTest {
     private WebDriver driver;
 
     @BeforeAll
-    public static void setupAll() {
+    static void setupAll() {
         WebDriverManager.chromedriver().setup();
     }
 
@@ -29,7 +29,7 @@ class CallBackTest {
         ChromeOptions options = new ChromeOptions();
         options.addArguments("--disable-dev-shm-usage");
         options.addArguments("--no-sandbox");
- //       options.addArguments("--headless");
+        options.addArguments("--headless");
         driver = new ChromeDriver(options);
         driver.get("http://localhost:9999");
     }
